@@ -6,7 +6,7 @@ d values and subsampling confidence bounds, computed by linear programming.
 d Requires Stata 16 or later.
 d
 d Fernando Borraz, Universidad de la Republica
-d Distribution-Date: 20261125
+d Distribution-Date: 20261204
 f btransport.ado
 f btransport.sthlp
 a btransport_example.do
