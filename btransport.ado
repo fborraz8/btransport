@@ -648,11 +648,11 @@ void btr_run(real scalar nsamp, real scalar k, real scalar mono, real scalar met
             }
         }
         if (sg != 0 & bp < .) {
-            if (bp > dmin + 1e-6) lb = max((0, bp - sqrt(frac)*btr_pctl(bb :- bp, 0.95)))
+            if (bp > dmin + 1e-6) lb = (btr_pctl(bb :- bp, 0.95) < . ? max((0, bp - sqrt(frac)*btr_pctl(bb :- bp, 0.95))) : .)
             else                  lb = 0
         }
-        dlo = max((0, dmin - sqrt(frac)*btr_pctl(db :- dmin, 0.95)))
-        dhi = max((0, dmin - sqrt(frac)*btr_pctl(db :- dmin, 0.05)))
+        dlo = (btr_pctl(db :- dmin, 0.95) < . ? max((0, dmin - sqrt(frac)*btr_pctl(db :- dmin, 0.95))) : .)
+        dhi = (btr_pctl(db :- dmin, 0.05) < . ? max((0, dmin - sqrt(frac)*btr_pctl(db :- dmin, 0.05))) : .)
     }
     st_matrix("__btr_res", (D0, sg, dmin, ds, bp, lb, dlo, dhi, reps, nd, K, nc, nbf, nno))
     st_matrix("__btr_bnd", BND)
