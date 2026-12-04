@@ -148,4 +148,4 @@ Working paper.
 {title:Author}
 
 {pstd}
-Fernando Borraz, Universidad de la Republica.
+Fernando Borraz, Universidad de la Republica. Email: {browse "mailto:fernando.borraz@cienciassociales.edu.uy":fernando.borraz@cienciassociales.edu.uy}
