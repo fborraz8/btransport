@@ -1,4 +1,4 @@
-*! btransport 0.1  25nov2026  Fernando Borraz
+*! btransport 1.0  04dec2026  Fernando Borraz
 *! Bounded transport: combining a survey with census data when a discrete
 *! variable is observed only in the survey. Sharp bounds, smallest discrepancy
 *! compatible with the data, breakdown value and subsampling confidence bound.
