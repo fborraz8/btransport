@@ -1,5 +1,5 @@
 {smcl}
-{* *! version 0.1  25nov2026}{...}
+{* *! version 1.0  04dec2026}{...}
 {title:Title}
 
 {phang}
